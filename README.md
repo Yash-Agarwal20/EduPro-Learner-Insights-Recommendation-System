@@ -1,5 +1,7 @@
 # EduPro — Learner Insights & Recommendation System
 
+**Live demo:** [Open the Streamlit application](https://edupro-learner-insights-recommendation-system-9ms39eh8epdnkbyg.streamlit.app/)
+
 A Data Science project completed during my **Unified Mentor internship**, combining behavioral learner segmentation with personalized course recommendations. The Streamlit application presents learner profiles, segment insights and course rankings using prepared datasets.
 
 ## Problem statement
